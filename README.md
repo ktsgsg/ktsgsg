@@ -1,16 +1,16 @@
-## Hi there 👋
+# ktsgsg
 
-<!--
-**ktsgsg/ktsgsg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+愛知県在住
 
-Here are some ideas to get you started:
+何かを作りながら試行錯誤するのが好きな学生エンジニアです。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👤 About Me
+
+学業の効率化や日常のちょっとした困りごとを、自作のツールで解決するのが好きです。
+サークルでのチーム開発やハッカソンにも参加しながら、
+「作って、動かして、考え直す」というサイクルを楽しんでいます。
+
+最近は検索アルゴリズムの学習や、設計・ドメインモデリングといった
+「コードを書く前の考え方」にも関心が広がってきました。
